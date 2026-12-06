@@ -19,6 +19,7 @@
   h2{color:var(--leaf);margin-top:0}
   h3{margin-bottom:4px}
   a{color:var(--leaf)}
+  ul{margin:0 0 12px;padding-left:22px}
   footer{text-align:center;color:var(--muted);font-size:14px}
 </style>
 </head>
@@ -29,14 +30,24 @@
 
   <section id="tr" lang="tr">
     <h2>Gizlilik Politikası</h2>
-    <p><b>Yürürlük tarihi:</b> 11 Kasım 2026 · <b>Son güncelleme:</b> 6 Aralık 2026</p>
+    <p><b>Yürürlük tarihi:</b> 11 Kasım 2026 · <b>Son güncelleme:</b> 6 Aralık 2026 (sıralama özelliği eklendi)</p>
     <p><b>Çengelle</b> (eski adıyla WordBloom, "uygulama"), <b>ZDS Apps</b> tarafından geliştirilen bir İngilizce kelime bulmaca oyunudur. Bu sayfa, uygulamanın hangi bilgileri nasıl kullandığını açıklar.</p>
 
     <h3>Topladığımız bilgiler</h3>
-    <p>Uygulama hesap açtırmaz; adını, e-posta adresini, telefon numaranı ya da konumunu istemez. Oyundaki ilerlemen (yıldızlar, papatyalar, kelime albümü, yarım kalan bulmacalar, ayarlar) yalnızca <b>senin cihazında</b> saklanır ve bize gönderilmez. Bu verilere biz erişemeyiz.</p>
+    <p>Uygulama hesap açtırmaz; e-posta adresini, telefon numaranı, şifre ya da konumunu istemez. Oyundaki ilerlemen (papatyalar, kelime albümü, yarım kalan bulmacalar, ayarlar) <b>senin cihazında</b> saklanır. Bunun tek istisnası aşağıda anlatılan sıralama özelliğidir.</p>
+
+    <h3>Sıralama (Google Firebase)</h3>
+    <p>Oyuncuları yıldız sayısına göre sıralayan bir sıralama tablosu vardır. Bunun için uygulama ilk açılışta senden bir <b>takma ad</b> ve bir hayvan simgesi seçmeni ister. Gerçek adını yazmak zorunda değilsin; bir takma ad kullanmanı öneririz.</p>
+    <p>Sıralama için şu bilgiler Google'ın <b>Firebase</b> hizmetinde (Firebase Authentication ve Cloud Firestore) saklanır:</p>
+    <ul>
+      <li>yazdığın takma ad ve seçtiğin simge,</li>
+      <li>toplam yıldız sayın ve son güncellenme zamanı,</li>
+      <li>Firebase'in cihazına verdiği, seni tanımlamayan rastgele bir <b>anonim kullanıcı kimliği</b>.</li>
+    </ul>
+    <p>Takma adın, simgen ve yıldız sayın sıralamada <b>diğer oyunculara görünür</b>. Bu bilgileri yalnızca sıralamayı göstermek için kullanırız; satmayız, reklam için kullanmayız ve başkalarıyla paylaşmayız. Veriler aktarım sırasında şifrelenir (HTTPS). Firebase hakkında: <a href="https://firebase.google.com/support/privacy">Firebase gizlilik ve güvenlik</a>.</p>
 
     <h3>Reklamlar (Google AdMob)</h3>
-    <p>Uygulama, isteğe bağlı <b>ödüllü reklamlar</b> için Google AdMob kullanır. Reklamlar yalnızca sen "Reklam izle" düğmesine bastığında gösterilir. AdMob; reklam kimliği, cihaz ve uygulama bilgileri, IP adresinden tahmin edilen yaklaşık konum ve reklam etkileşimleri gibi verileri reklam göstermek, ölçmek ve kötüye kullanımı önlemek için toplayabilir.</p>
+    <p>Uygulama Google AdMob reklamları gösterir: papatya kazanmak için isteğe bağlı <b>ödüllü reklamlar</b> ve birkaç bölümde bir bölüm aralarında gösterilen <b>tam ekran reklamlar</b>. AdMob; reklam kimliği, cihaz ve uygulama bilgileri, IP adresinden tahmin edilen yaklaşık konum ve reklam etkileşimleri gibi verileri reklam göstermek, ölçmek ve kötüye kullanımı önlemek için toplayabilir.</p>
     <p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılardan, reklam verileri işlenmeden önce Google'ın onay formu ile izin istenir. Kararını uygulamanın başlangıç ekranındaki <b>"Reklam gizlilik ayarları"</b> düğmesinden istediğin zaman değiştirebilirsin.</p>
     <p>Kişiselleştirilmiş reklamları telefonunun <b>Ayarlar → Google → Reklamlar</b> bölümünden kapatabilir ya da reklam kimliğini silebilirsin. Ayrıntılar: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/partner-sites">Google'ın iş ortaklarının verileri nasıl kullandığı</a>.</p>
 
@@ -47,10 +58,11 @@
     <p>Günün bulmacasını çözünce sonucunu paylaşabilirsin. Paylaşım telefonunun kendi paylaşma menüsüyle yapılır ve yalnızca sen paylaşmayı seçersen gerçekleşir. Paylaşılan metin sadece tarih, seviye, yıldız ve bulmacanın şeklini içerir. Bu bilgiler bize gönderilmez.</p>
 
     <h3>İnternet</h3>
-    <p>Oyun internetsiz çalışır. İnternet yalnızca reklamları yüklemek ve onay formunu göstermek için kullanılır.</p>
+    <p>Oyun internetsiz de oynanabilir. İnternet; reklamları yüklemek, onay formunu göstermek ve sıralamayı güncellemek için kullanılır.</p>
 
     <h3>Verilerin silinmesi</h3>
-    <p>Cihazındaki oyun verilerini silmek için uygulamayı kaldırman ya da <b>Ayarlar → Uygulamalar → Çengelle → Depolama → Verileri temizle</b> yolunu izlemen yeterlidir. Bizde senin hakkında saklanan bir veri yoktur.</p>
+    <p>Cihazındaki oyun verilerini silmek için uygulamayı kaldırman ya da <b>Ayarlar → Uygulamalar → Çengelle → Depolama → Verileri temizle</b> yolunu izlemen yeterlidir.</p>
+    <p>Sıralamadaki kaydının (takma ad, simge, yıldız sayısı) silinmesini istersen <a href="mailto:iletisim.zdsapps@gmail.com?subject=Çengelle sıralama kaydımı sil">iletisim.zdsapps@gmail.com</a> adresine takma adını ve simgeni yazarak e-posta gönder. Kaydın en geç <b>30 gün</b> içinde silinir. Takma adını uygulamadaki sıralama ekranından istediğin zaman değiştirebilirsin.</p>
 
     <h3>Çocuklar</h3>
     <p>Çengelle <b>13 yaş ve üzeri</b> kullanıcılar için tasarlanmıştır ve 13 yaşın altındaki çocuklara yönelik değildir. 13 yaşından küçük çocuklardan bilerek kişisel bilgi toplamayız.</p>
@@ -64,14 +76,24 @@
 
   <section id="en" lang="en">
     <h2>Privacy Policy</h2>
-    <p><b>Effective date:</b> November 11, 2026 · <b>Last updated:</b> December 6, 2026</p>
+    <p><b>Effective date:</b> November 11, 2026 · <b>Last updated:</b> December 6, 2026 (leaderboard added)</p>
     <p><b>Çengelle</b> (formerly WordBloom, "the app") is an English vocabulary crossword game developed by <b>ZDS Apps</b>. This page explains what information the app uses and how.</p>
 
     <h3>Information we collect</h3>
-    <p>The app does not require an account and does not ask for your name, email address, phone number or location. Your game progress (stars, daisies, word album, unfinished puzzles, settings) is stored <b>only on your device</b> and is never sent to us. We have no access to it.</p>
+    <p>The app does not require an account and does not ask for your email address, phone number, a password or your location. Your game progress (daisies, word album, unfinished puzzles, settings) is stored <b>on your device</b>. The only exception is the leaderboard described below.</p>
+
+    <h3>Leaderboard (Google Firebase)</h3>
+    <p>The app has a leaderboard that ranks players by their number of stars. For this, on first launch the app asks you to choose a <b>nickname</b> and an animal icon. You don't have to use your real name; we recommend a nickname.</p>
+    <p>The following is stored with Google's <b>Firebase</b> services (Firebase Authentication and Cloud Firestore):</p>
+    <ul>
+      <li>your nickname and chosen icon,</li>
+      <li>your total number of stars and when it was last updated,</li>
+      <li>a random <b>anonymous user ID</b> created by Firebase for your device, which does not identify you.</li>
+    </ul>
+    <p>Your nickname, icon and star count are <b>visible to other players</b> on the leaderboard. We use this information only to show the leaderboard; we do not sell it, use it for advertising or share it with others. Data is encrypted in transit (HTTPS). About Firebase: <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
 
     <h3>Advertising (Google AdMob)</h3>
-    <p>The app uses Google AdMob for optional <b>rewarded ads</b>, which are shown only when you tap a "Watch ad" button. AdMob may collect data such as your advertising ID, device and app information, approximate location derived from your IP address, and ad interactions in order to serve and measure ads and prevent fraud.</p>
+    <p>The app shows Google AdMob ads: optional <b>rewarded ads</b> to earn daisies, and <b>full-screen ads</b> shown between levels every few levels. AdMob may collect data such as your advertising ID, device and app information, approximate location derived from your IP address, and ad interactions in order to serve and measure ads and prevent fraud.</p>
     <p>Users in the European Economic Area, the United Kingdom and Switzerland are asked for consent through Google's consent form before ad data is processed. You can change your choice at any time with the <b>"Reklam gizlilik ayarları" (Ad privacy settings)</b> button on the app's start screen.</p>
     <p>You can opt out of personalized ads or delete your advertising ID in your phone's <b>Settings → Google → Ads</b>. Learn more: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from partner apps</a>.</p>
 
@@ -82,10 +104,11 @@
     <p>After solving the daily puzzle you can share your result. Sharing uses your phone's own share menu and happens only if you choose to share. The shared text contains only the date, level, stars and the shape of the puzzle. Nothing is sent to us.</p>
 
     <h3>Internet</h3>
-    <p>The game works offline. Internet access is used only to load ads and show the consent form.</p>
+    <p>The game can be played offline. Internet access is used to load ads, show the consent form and update the leaderboard.</p>
 
     <h3>Data deletion</h3>
-    <p>To delete the game data on your device, uninstall the app or go to <b>Settings → Apps → Çengelle → Storage → Clear data</b>. We do not keep any data about you.</p>
+    <p>To delete the game data on your device, uninstall the app or go to <b>Settings → Apps → Çengelle → Storage → Clear data</b>.</p>
+    <p>To have your leaderboard entry (nickname, icon, star count) deleted, email <a href="mailto:iletisim.zdsapps@gmail.com?subject=Delete my Çengelle leaderboard entry">iletisim.zdsapps@gmail.com</a> with your nickname and icon. Your entry will be deleted within <b>30 days</b>. You can change your nickname at any time from the leaderboard screen in the app.</p>
 
     <h3>Children</h3>
     <p>Çengelle is designed for users <b>aged 13 and over</b> and is not directed at children under 13. We do not knowingly collect personal information from children under 13.</p>
